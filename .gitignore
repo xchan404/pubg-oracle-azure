@@ -1,0 +1,43 @@
+# ── Secrets & sessions (NEVER commit) ────────────────────────
+.env
+*.session
+*.session-journal
+
+# ── Python runtime ───────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ── Data & model artifacts (regenerable / large) ─────────────
+data/
+logs/
+db/*.db
+catboost_info/
+mlruns/
+
+# ── OS junk ──────────────────────────────────────────────────
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# ── SSH keys (never commit) ─────────────────────────────────
+*.pem
+
+# local git bundles (transport files, not source)
+*.bundle
+
+# ── Azure bonus secrets (never commit) ─────────────────────────────────────
+# SAS tokens, storage keys, generated .env files and SSH material.
+docs/azure-evidence/**/secrets/
+docs/azure-evidence/**/*.sas
+azure.env
+.env.azure
+scripts/azure/*.local
+*.key
